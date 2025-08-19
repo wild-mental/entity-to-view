@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-EngLearningApplication<eng-learning>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "entity.view.sample.eng_learning.EngLearningApplication",
+            "projectName": "eng-learning",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
